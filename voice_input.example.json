@@ -1,0 +1,13 @@
+{
+  "hotkey_vk": 163,
+  "hotkey_name": "右Ctrl",
+  "hold_mode": "raw",
+  "double_tap_mode": "raw",
+  "hold_delay": 0.25,
+  "double_tap_window": 0.45,
+  "model": "",
+  "hotwords": "",
+  "max_seconds": 600,
+  "restore_clipboard": true,
+  "workbench_port": 8766
+}
